@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-26",
   "events": [
     { "id": "musinsa-2025-outlet", "store": "무신사", "name": "아울렛위크", "start": "2025-05-19", "end": "2025-06-02", "conf": "press", "note": "무신사 아울렛 봄·여름 시즌오프.", "url": "https://magazine.hankyung.com/business/article/202505190915b" },
     { "id": "uniqlo-2025-summer", "store": "유니클로", "name": "여름 감사제", "start": "2025-05-30", "end": "2025-06-05", "conf": "roundup", "note": "기사마다 5월 29일~6월 4일, 5월 30일~6월 5일로 달라요.", "url": "https://www.wikitree.co.kr/articles/1139007" },
@@ -25,10 +25,15 @@
     { "id": "zara-2026-summer", "store": "자라", "name": "여름 세일", "start": "2026-06-24", "end": null, "conf": "press", "note": "온라인 6월 24일 오후 8시, 매장 25일부터. 재고가 없어질 때까지.", "url": "https://v.daum.net/v/20260624181505417" },
     { "id": "ksale-2026", "store": "정부 행사", "name": "K-세일페스타", "start": "2026-10-29", "end": "2026-11-15", "conf": "roundup", "note": "코리아 그랜드 페스티벌 쇼핑 부문.", "url": "https://braindetox.kr/posts/korea_sale_festa_2026_dates.html" },
     { "id": "29cm-2026-winter", "store": "29CM", "name": "겨울 이구위크", "start": "2026-11-09", "end": "2026-11-19", "conf": "press", "note": "오프라인 혜택은 22일까지.", "url": "https://www.inews24.com/view/2023371" },
+    { "id": "wconcept-2026-wweek-winter", "store": "W컨셉", "name": "겨울 더블유위크", "start": "2026-11-09", "end": "2026-11-25", "conf": "press", "url": "https://www.newspim.com/news/view/20261109000589" },
     { "id": "muji-2026-week", "store": "무인양품", "name": "MUJI WEEK", "start": "2026-11-13", "end": "2026-11-23", "conf": "roundup", "note": "MUJI 앱 회원 10% 할인.", "url": "https://dazabi.com/gesipan/fc_forum/view.php?id=1219" },
+    { "id": "zigzag-2026-bf", "store": "지그재그", "name": "겨울 직잭팟", "start": "2026-11-16", "end": "2026-12-02", "conf": "press", "note": "블랙프라이데이 행사예요.", "url": "https://www.ktnews.com/news/articleView.html?idxno=150192" },
+    { "id": "ably-2026-bf", "store": "에이블리", "name": "에블프 (블랙프라이데이)", "start": "2026-11-16", "end": "2026-12-03", "conf": "press", "url": "https://www.segye.com/newsView/20261116503390" },
     { "id": "musinsa-2026-winter", "store": "무신사", "name": "무진장 26 겨울 블랙프라이데이", "start": "2026-11-22", "end": "2026-12-02", "conf": "press", "note": "11월 22일 오후 7시 시작. 20~22일 카운트다운 쿠폰.", "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1442573" },
     { "id": "hm-2026-bf", "store": "H&M", "name": "블랙프라이데이", "start": "2026-11-26", "end": "2026-12-01", "conf": "roundup", "note": "11월 27~30일로 적은 곳도 있어요.", "url": "https://www.esquirekorea.co.kr/article/1912434" },
     { "id": "zara-2026-bf", "store": "자라", "name": "블랙프라이데이", "start": "2026-11-27", "end": "2026-12-01", "conf": "press", "url": "https://www.esquirekorea.co.kr/article/1912434" },
-    { "id": "zara-2026-winter", "store": "자라", "name": "겨울 세일", "start": "2026-12-16", "end": null, "conf": "expected", "note": "작년(12월 16일 오후 8시) 기준 예상이에요. 발표되면 바뀌어요.", "url": "https://www.allurekorea.com/2025/12/16/%eb%8b%a4%ea%b0%80%ec%98%a4%eb%8a%94-%ec%9e%90%eb%9d%bc-%ec%84%b8%ec%9d%bc%ec%97%90%eb%8a%94-%ec%9d%b4%ea%b2%83%ec%9d%84-%eb%86%93%ec%b9%98%ec%a7%80-%eb%a7%88%ec%84%b8%ec%9a%94/" }
+    { "id": "uniqlo-2026-winter", "store": "유니클로", "name": "겨울 감사제", "start": "2026-11-27", "end": "2026-12-10", "conf": "press", "note": "12월 3일까지 1차, 4일부터 2차.", "url": "https://www.ggilbo.com/news/articleView.html?idxno=1195345" },
+    { "id": "musinsa-2026-yearend", "store": "무신사", "name": "연말 결산 빅세일", "start": "2026-12-07", "end": "2026-12-28", "conf": "official", "note": "12월 17일까지로 적은 안내도 있어요.", "url": "https://www.musinsa.com/campaign/2026seasonoff2/0" },
+    { "id": "zara-2026-winter", "store": "자라", "name": "겨울 세일", "start": "2026-12-16", "end": null, "conf": "press", "note": "온라인 12월 16일 오후 8시, 매장 17일부터. 재고가 없어질 때까지.", "url": "https://www.gukjenews.com/news/articleView.html?idxno=3783299" }
   ]
 }
